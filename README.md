@@ -26,6 +26,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - I used [next-seo](https://github.com/garmeeh/next-seo) to handle SEO for all the pages
 - used SSR as requested and added option for caching too,
 
+
+
 ```bash
    res.setHeader(
    "Cache-Control",
