@@ -12,6 +12,10 @@ This is a [Blog-UI](https://blog-ui-psi.vercel.app/) project
 
 First, run the development server:
 
+
+
+
+
 ```bash
 npm run dev
 # or
